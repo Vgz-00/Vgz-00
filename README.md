@@ -1,4 +1,3 @@
-### 
 
 ---
 
@@ -12,101 +11,148 @@ Além disso de forma complementar possuo conhecimentos em desenvolvimento mobile
 
 ### Tecnologias que uso ou já usei
 
-## Desenvolvimento de Jogos
++ ═══[ LINGUAGENS DE PROGRAMAÇÃO ]═══ + 
 
 <p>
-  
-  <a href="https://godotengine.org/pt-br/">
-  <img href="https://godotengine.org/pt-br/" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg"  width="30"/>  
-  </a>
-  
-  <a href="https://love2d.org/">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/love2d/love2d-original.svg" width="30"/>
-  </a>
-
+    
    <a href="https://www.python.org/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30"/>
+    <img src="https://skillicons.dev/icons?i=python&theme=dark"  />
    </a>
 
    <a href="https://www.lua.org/portugues.html">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-plain.svg" width="30" />
+    <img src="https://skillicons.dev/icons?i=lua&theme=dark"/>
    </a>
-
-   <a href="https://dotnet.microsoft.com/pt-br/languages/csharp">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="30"/>
-   </a>
-
-   <a href="https://dotnet.microsoft.com/pt-br/languages/csharp">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="30"/>
-   </a>
-
-   <a href="https://inkscape.org/release/inkscape-1.4.2/windows/64-bit/msi/dl/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original-wordmark.svg" width="30"/>
-   </a>
+    
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://skillicons.dev/icons?i=ts&theme=dark" />
+   </a> 
+    
+   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://skillicons.dev/icons?i=js&theme=dark" />
+   </a> 
   
-  
+   <a href="https://dart.dev/">
+    <img src="https://skillicons.dev/icons?i=dart&theme=dark" />
+   </a> 
+   
 </p>
 
----
-
-## Ferramentas de processos ageis e auxiliares
++ ═══[ GAME DEV ]═══ +
 
 <p>
-
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" width="30" height="30" />
   
+   <a href="https://godotengine.org/pt-br/">
+    <img src="https://skillicons.dev/icons?i=godot&theme=dark"  />
+   </a>
+   
 </p>
 
----
++ ═══[ BACKEND TOOLS ]═══ +
 
-## Mobile 
-<p>
+<p> 
   
-  <a href="https://flutter.dev/">
-   <img loading=lazy src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="30" height="30" />
+
+  <a href="https://nodejs.org/docs/latest/api/">
+    <img src="https://skillicons.dev/icons?i=nodejs&theme=dark"  />
   </a>
 
-  <a href="https://dart.dev/">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="30" height="30" />
+  <a href="https://expressjs.com/pt-br/5x/starter/installing/">
+    <img src="https://skillicons.dev/icons?i=express&theme=dark"  />
+  </a>
+
+  <a href="https://www.prisma.io/docs">
+    <img src="https://skillicons.dev/icons?i=prisma&theme=dark"  />
+  </a>
+
+   <a href="https://fastapi.tiangolo.com/">
+    <img src="https://skillicons.dev/icons?i=fastapi&theme=dark"  />
+  </a>
+
+   <a href="https://www.prisma.io/docs">
+    <img src="https://skillicons.dev/icons?i=mysql&theme=dark"  />
+  </a>
+
+   <a href="https://fastapi.tiangolo.com/">
+    <img src="https://skillicons.dev/icons?i=postgresql&theme=dark"  />
+  </a>
+
+ 
+</p>
+
++ ═══[ FRONTEND TOOLS ]═══ +
+
+<p> 
+  
+   <a href="https://www.prisma.io/docs">
+    <img src="https://skillicons.dev/icons?i=html&theme=dark"  />
+  </a>
+
+   <a href="https://fastapi.tiangolo.com/">
+    <img src="https://skillicons.dev/icons?i=css&theme=dark"  />
+  </a>
+  
+  <a href="https://flutter.dev/">
+   <img src="https://skillicons.dev/icons?i=flutter&theme=dark" />
   </a> 
   
-<p>
-          
----
+  <a href="https://fastapi.tiangolo.com/">
+    <img src="https://skillicons.dev/icons?i=tailwind&theme=dark"  />
+  </a>
+  
+  <a href="https://flutter.dev/">
+   <img src="https://skillicons.dev/icons?i=react&theme=dark" />
+  </a> 
 
-## Devops e ferramentas
-<p>
+  
+</p>
+
++ ═══[ QA TOOLS ]═══ +
+
+
+<p> 
+  
+  <a href="https://www.prisma.io/docs">
+    <img src="https://skillicons.dev/icons?i=jest&theme=dark"  />
+  </a>
+
+  
+  <a href="https://www.prisma.io/docs">
+    <img src="https://skillicons.dev/icons?i=postman&theme=dark"  />
+  </a>
+
+  
+  <a href="https://playwright.dev/">
+    <img src="https://playwright.dev/img/playwright-logo.svg" weight="50" height="50" />
+  </a>
+
+  
+</p>
+
+
+
++ ═══[ OPS, AGIL E OUTRAS TOOLS ]═══ +
+
+<p> 
   
   <a href="https://developer.hashicorp.com/vagrant" >
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vagrant/vagrant-original.svg" width="30" />
+   <img src="https://skillicons.dev/icons?i=v&theme=dark" />
   </a> 
 
   <a href="https://www.docker.com/" >
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" />
-  </a>
-
-  <a href="https://www.sonarsource.com/products/sonarqube/" >
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" width="30" height="30" />
-  </a>
-
-  <a href="https://www.jenkins.io/" >
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" width="30" height="30" />        
+   <img src="https://skillicons.dev/icons?i=docker&theme=dark" />
   </a>
   
-<p> 
+  <a href="https://www.docker.com/" >
+   <img src="https://skillicons.dev/icons?i=git&theme=dark" />
+  </a>
 
-## Desenvolvimento no geral e ferramentas
- 
-<p>
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"  width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="30"/>
+  <a href="https://www.docker.com/" >
+   <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+  </a>
   
 </p>
+
+---
 
 ## 🔗 Links / Contato
 
