@@ -7,7 +7,7 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
 
 ### Tecnologias que uso ou já usei
 
-+ ═══[ FullStack - Tech tools ]═══ + 
++ ═══[ Tech tools ]═══ + 
 
 <p>
 
@@ -22,6 +22,14 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
     <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" width="100"/>
    </a> 
+
+   <a href="https://www.lua.org/docs.html">
+    <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white" width="50"  />
+   </a>
+   
+   <a href="https://docs.python.org/3/">
+    <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" width="70"  />
+   </a>
 
 
    ---
@@ -68,14 +76,6 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
 + ═══[ Game Dev ]═══ +
 
 <p>
-
-   <a href="https://www.lua.org/docs.html">
-    <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" width="40"  />
-   </a>
-   
-   <a href="https://docs.python.org/3/">
-    <img src="https://img.shields.io/badge/Python-02303A?style=for-the-badge&logo=python&logoColor=white" width="60"  />
-   </a>
 
    ---
 
