@@ -11,28 +11,61 @@ Além disso de forma complementar possuo conhecimentos em desenvolvimento mobile
 
 ### Tecnologias que uso ou já usei
 
-+ ═══[ LINGUAGENS DE PROGRAMAÇÃO ]═══ + 
++ ═══[ TECH STACK & TOOLS ]═══ + 
 
 <p>
-    
-   <a href="https://www.python.org/">
-    <img src="https://skillicons.dev/icons?i=python&theme=dark"  />
-   </a>
 
-   <a href="https://www.lua.org/portugues.html">
-    <img src="https://skillicons.dev/icons?i=lua&theme=dark"/>
-   </a>
+  <a href="https://www.php.net/docs.php">
+     <img src="https://img.shields.io/badge/Php-22314E?style=for-the-badge&logo=php&logoColor=white" width="55" />
+   </a> 
+
+       
+   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/Laravel-8F0000?style=for-the-badge&logo=laravel&logoColor=white" width="75"/>
+   </a> 
+
     
    <a href="https://www.typescriptlang.org/docs/">
-    <img src="https://skillicons.dev/icons?i=ts&theme=dark" />
+    <img src="https://img.shields.io/badge/Typescript-000000?style=for-the-badge&logo=typescript&logoColor=white" width="100" />
+   </a> 
+
+   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" width="100"/>
+   </a> 
+
+   
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=9FEAF9" width="70" />
    </a> 
     
-   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://skillicons.dev/icons?i=js&theme=dark" />
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=9FEAF9" width="120" />
    </a> 
-  
-   <a href="https://dart.dev/">
-    <img src="https://skillicons.dev/icons?i=dart&theme=dark" />
+
+    
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/Tauri-000?style=for-the-badge&logo=Tauri&logoColor=white" width="70" />
+   </a> 
+
+   
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/ThreeJs-black?style=for-the-badge&logo=three.js&logoColor=white" width="80" />
+   </a> 
+
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/Node%20js-1C4913?style=for-the-badge&logo=nodedotjs&logoColor=white" width="70" />
+   </a> 
+   
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" width="100" />
+   </a> 
+   
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" width="100" />
+   </a> 
+   
+   <a href="https://www.typescriptlang.org/docs/">
+    <img src="https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white" width="60" />
    </a> 
    
 </p>
@@ -50,7 +83,14 @@ Além disso de forma complementar possuo conhecimentos em desenvolvimento mobile
 + ═══[ BACKEND TOOLS ]═══ +
 
 <p> 
-  
+
+   <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python&theme=dark"  />
+   </a>
+
+   <a href="https://www.lua.org/portugues.html">
+    <img src="https://skillicons.dev/icons?i=lua&theme=dark"/>
+   </a>
 
   <a href="https://nodejs.org/docs/latest/api/">
     <img src="https://skillicons.dev/icons?i=nodejs&theme=dark"  />
