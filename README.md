@@ -1,7 +1,7 @@
 
 ---
 
-Atualmente, estou em estudo contínuo de QA (Quality Assurance), com foco em testes de software, qualidade, automação, documentação e análise de bugs, buscando construir minha carreira na área.
+Sou um desenvolvedor de software  ,com foco em testes de software, qualidade, automação.
 
 Em questão de desenvolvimento tenho principal experiencia pratica e técnica com desenvolvimento de jogos solo fazendo protótipos e projetos próprios com ferramentas como ( GODOT | GDScript ou C# & Love2D | Lua ).
 
@@ -11,19 +11,13 @@ Além disso de forma complementar possuo conhecimentos em desenvolvimento mobile
 
 ### Tecnologias que uso ou já usei
 
-+ ═══[ TECH STACK & TOOLS ]═══ + 
++ ═══[ Tech Stack & Tools ]═══ + 
 
 <p>
 
   <a href="https://www.php.net/docs.php">
      <img src="https://img.shields.io/badge/Php-22314E?style=for-the-badge&logo=php&logoColor=white" width="55" />
    </a> 
-
-       
-   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://img.shields.io/badge/Laravel-8F0000?style=for-the-badge&logo=laravel&logoColor=white" width="75"/>
-   </a> 
-
     
    <a href="https://www.typescriptlang.org/docs/">
     <img src="https://img.shields.io/badge/Typescript-000000?style=for-the-badge&logo=typescript&logoColor=white" width="100" />
@@ -34,163 +28,158 @@ Além disso de forma complementar possuo conhecimentos em desenvolvimento mobile
    </a> 
 
    
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://react.dev/">
     <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=9FEAF9" width="70" />
    </a> 
     
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://tailwindcss.com/">
     <img src="https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=9FEAF9" width="120" />
    </a> 
 
     
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://v2.tauri.app/">
     <img src="https://img.shields.io/badge/Tauri-000?style=for-the-badge&logo=Tauri&logoColor=white" width="70" />
    </a> 
 
    
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://threejs.org/docs/">
     <img src="https://img.shields.io/badge/ThreeJs-black?style=for-the-badge&logo=three.js&logoColor=white" width="80" />
    </a> 
 
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://nodejs.org/docs/latest/api/">
     <img src="https://img.shields.io/badge/Node%20js-1C4913?style=for-the-badge&logo=nodedotjs&logoColor=white" width="70" />
    </a> 
    
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://expressjs.com/pt-br/">
     <img src="https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white" width="100" />
    </a> 
    
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://reactnative.dev/docs/environment-setuphttps://reactnative.dev/docs/environment-setup">
     <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" width="100" />
    </a> 
    
-   <a href="https://www.typescriptlang.org/docs/">
+   <a href="https://expo.dev/">
     <img src="https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white" width="60" />
    </a> 
    
 </p>
 
-+ ═══[ GAME DEV ]═══ +
++ ═══[ Game Dev ]═══ +
 
 <p>
-  
-   <a href="https://godotengine.org/pt-br/">
-    <img src="https://skillicons.dev/icons?i=godot&theme=dark"  />
+
+   <a href="https://devdocs.io/cpp">
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" width="55"  />
    </a>
+   
+   <a href="https://www.lua.org/docs.html">
+    <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" width="55"  />
+   </a>
+   
+   <a href="https://docs.python.org/3/">
+    <img src="https://img.shields.io/badge/Python-02303A?style=for-the-badge&logo=python&logoColor=white" width="75"  />
+   </a>
+
+   <a href="https://godotengine.org/pt-br/">
+    <img src="https://img.shields.io/badge/Godot-00457C?style=for-the-badge&logo=GodotEngine&logoColor=white" width="65"  />
+   </a>
+   
+   <a href="https://love2d.org/wiki/Main_Page">
+    <img src="https://img.shields.io/badge/Love2d-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#white" width="70"  />
+   </a>
+
+   
+   <a href="https://www.pygame.org/docs/">
+    <img src="https://img.shields.io/badge/Pygame-02303A?style=for-the-badge&logo=lutris&logoColor=white" width="70"  />
+   </a>
+
+   
+   <a href="https://inkscape.org/pt-br/https://inkscape.org/pt-br/">
+    <img src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=Inkscape&logoColor=white" width="80"  />
+   </a>
+  
+   
    
 </p>
 
-+ ═══[ BACKEND TOOLS ]═══ +
++ ═══[ Iot, Embedded sys, Eletronics]═══ +
+
+<p>
+
+   <a href="https://devdocs.io/cpp">
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" width="50"  />
+   </a>
+
+   <a href="https://docs.arduino.cc/">
+    <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" width="75"  />
+   </a>              
+
+   <a href="https://docs.arduino.cc/software/ide/">
+    <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" width="94"  />
+   </a>
+
+   <a href="https://docs.wokwi.com/">
+    <img src="https://img.shields.io/badge/Wokwi-03234B?style=for-the-badge&logo=tinkercad&logoColor=white" width="75"  />
+   </a>             
+   
+</p>
+
++ ═══[ Databases ]═══ +
 
 <p> 
 
    <a href="https://www.python.org/">
-    <img src="https://skillicons.dev/icons?i=python&theme=dark"  />
+    <img src="https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" width="68"  />
    </a>
 
    <a href="https://www.lua.org/portugues.html">
-    <img src="https://skillicons.dev/icons?i=lua&theme=dark"/>
+    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" width="90" />
    </a>
 
-  <a href="https://nodejs.org/docs/latest/api/">
-    <img src="https://skillicons.dev/icons?i=nodejs&theme=dark"  />
-  </a>
-
-  <a href="https://expressjs.com/pt-br/5x/starter/installing/">
-    <img src="https://skillicons.dev/icons?i=express&theme=dark"  />
+   <a href="https://www.prisma.io/docs">
+    <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" width="60" />
   </a>
 
   <a href="https://www.prisma.io/docs">
-    <img src="https://skillicons.dev/icons?i=prisma&theme=dark"  />
-  </a>
-
-   <a href="https://fastapi.tiangolo.com/">
-    <img src="https://skillicons.dev/icons?i=fastapi&theme=dark"  />
-  </a>
-
-   <a href="https://www.prisma.io/docs">
-    <img src="https://skillicons.dev/icons?i=mysql&theme=dark"  />
-  </a>
-
-   <a href="https://fastapi.tiangolo.com/">
-    <img src="https://skillicons.dev/icons?i=postgresql&theme=dark"  />
+    <img src="https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white" width="58" />
   </a>
 
  
 </p>
 
-+ ═══[ FRONTEND TOOLS ]═══ +
-
-<p> 
-  
-   <a href="https://www.prisma.io/docs">
-    <img src="https://skillicons.dev/icons?i=html&theme=dark"  />
-  </a>
-
-   <a href="https://fastapi.tiangolo.com/">
-    <img src="https://skillicons.dev/icons?i=css&theme=dark"  />
-  </a>
-  
-  <a href="https://flutter.dev/">
-   <img src="https://skillicons.dev/icons?i=flutter&theme=dark" />
-  </a> 
-  
-  <a href="https://fastapi.tiangolo.com/">
-    <img src="https://skillicons.dev/icons?i=tailwind&theme=dark"  />
-  </a>
-  
-  <a href="https://flutter.dev/">
-   <img src="https://skillicons.dev/icons?i=react&theme=dark" />
-  </a> 
-
-  
-</p>
-
-+ ═══[ QA TOOLS ]═══ +
++ ═══[ Automation, QA, OPS and Others Tools ]═══ +
 
 
 <p> 
-  
-  <a href="https://www.prisma.io/docs">
-    <img src="https://skillicons.dev/icons?i=jest&theme=dark"  />
+
+  <a href="https://docs.n8n.io/">
+    <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&logoSize=auto" width="55"   />
   </a>
 
-  
-  <a href="https://www.prisma.io/docs">
-    <img src="https://skillicons.dev/icons?i=postman&theme=dark"  />
+  <a href="https://learning.postman.com/">
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" width="65"   />
   </a>
 
-  
-  <a href="https://playwright.dev/">
-    <img src="https://playwright.dev/img/playwright-logo.svg" weight="50" height="50" />
-  </a>
-
-  
-</p>
-
-
-
-+ ═══[ OPS, AGIL E OUTRAS TOOLS ]═══ +
-
-<p> 
-  
   <a href="https://developer.hashicorp.com/vagrant" >
-   <img src="https://skillicons.dev/icons?i=v&theme=dark" />
+   <img src="https://img.shields.io/badge/Vagrant-1868F2?style=for-the-badge&logo=Vagrant&logoColor=white" width="63"  />
   </a> 
 
   <a href="https://www.docker.com/" >
-   <img src="https://skillicons.dev/icons?i=docker&theme=dark" />
+   <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" width="58"  />
   </a>
   
-  <a href="https://www.docker.com/" >
-   <img src="https://skillicons.dev/icons?i=git&theme=dark" />
+  <a href="https://git-scm.com/docs/git" >
+   <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" width="40"  />
   </a>
 
-  <a href="https://www.docker.com/" >
-   <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+  <a href="https://trello.com/guide" >
+   <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" width="58"  />
   </a>
+
   
 </p>
+
+
 
 ---
 
