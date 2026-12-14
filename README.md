@@ -14,6 +14,10 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
   <a href="https://www.php.net/docs.php">
      <img src="https://img.shields.io/badge/Php-000000?style=for-the-badge&logo=php&logoColor=white" width="55" />
    </a> 
+
+   <a href="https://devdocs.io/cpp">
+    <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=c%2B%2B&logoColor=white" width="60"  />
+   </a>
     
    <a href="https://www.typescriptlang.org/docs/">
     <img src="https://img.shields.io/badge/Typescript-000000?style=for-the-badge&logo=typescript&logoColor=white" width="100" />
@@ -22,7 +26,7 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
     <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" width="100"/>
    </a> 
-
+   
    <a href="https://www.lua.org/docs.html">
     <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white" width="50"  />
    </a>
@@ -41,13 +45,7 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
     
    <a href="https://tailwindcss.com/">
     <img src="https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=9FEAF9" width="120" />
-   </a> 
-
-    
-   <a href="https://v2.tauri.app/">
-    <img src="https://img.shields.io/badge/Tauri-000?style=for-the-badge&logo=Tauri&logoColor=white" width="70" />
-   </a> 
-
+   </a>
    
    <a href="https://threejs.org/docs/">
     <img src="https://img.shields.io/badge/ThreeJs-black?style=for-the-badge&logo=three.js&logoColor=white" width="80" />
