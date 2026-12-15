@@ -1,7 +1,7 @@
 
 ---
 
-Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto voltado a criar soluções tecnologicas para web usando ferramentas como (javascript ou typescript, React, tailwind, Node.js + express e php, React-native + expo) e aplicações, quanto com desenvolvimento de jogos solo fazendo protótipos e projetos próprios com ferramentas como ( GODOT | GDScript - Love2D | Lua - c++ & python ), além de manter uma boa testabilidade e tentar trazer automações pras coisas quando possivél também.
+Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto voltado a criar soluções tecnologicas para web usando ferramentas como (javascript ou typescript, React, tailwind, Node.js + express, React-native + expo) e aplicações, quanto com desenvolvimento de jogos solo fazendo protótipos e projetos próprios com ferramentas como ( GODOT | GDScript - Love2D | Lua - c++ & python ), além de manter uma boa testabilidade e tentar trazer automações pras coisas quando possivél também.
 
 ---
 
