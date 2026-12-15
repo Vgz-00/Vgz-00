@@ -11,10 +11,6 @@ Sou um desenvolvedor de software ,Com experiencias em desenvolvimento tanto volt
 
 <p>
 
-  <a href="https://www.php.net/docs.php">
-     <img src="https://img.shields.io/badge/Php-000000?style=for-the-badge&logo=php&logoColor=white" width="55" />
-   </a> 
-
    <a href="https://devdocs.io/cpp">
     <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=c%2B%2B&logoColor=white" width="60"  />
    </a>
